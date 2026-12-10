@@ -1,0 +1,376 @@
+# JAYA SONICA S. — AI & Data Science Engineer | AI/ML Developer
+
+========================================================================
+
+## 1. PROFESSIONAL OVERVIEW & IDENTITY
+
+**Name:** Jaya Sonica S.  
+**Role:** AI & Data Science Engineer | AI/ML Developer  
+**Education:** B.Tech – Artificial Intelligence & Data Science  
+**Institution:** Rajalakshmi Institute of Technology (RIT), Chennai  
+**Academic Status:** Pre-Final Year Engineering Student  
+**CGPA:** 8.42
+
+**Professional Headline:**
+
+Building intelligent applications through AI, Machine Learning, Generative AI, and modern software engineering.
+
+**Tagline:**
+
+Transforming ideas into intelligent solutions — developing practical AI systems, LLM-powered applications, and scalable software products.
+
+**Professional Summary:**
+
+Jaya Sonica S. is an aspiring AI & Data Science Engineer specializing in Artificial Intelligence, Machine Learning, Natural Language Processing, Generative AI, and full-stack application development.
+
+Her technical interests include transformer architectures, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), vector databases, computer vision, business intelligence, and intelligent automation.
+
+She focuses on bridging theoretical AI concepts with practical engineering applications by developing end-to-end projects that combine intelligent models, backend systems, databases, data analytics, and interactive user interfaces.
+
+Her approach emphasizes continuous learning, practical implementation, problem-solving, and building technology-driven solutions for real-world challenges.
+
+## 2. ENGINEERING INTRODUCTION & DEVELOPMENT PHILOSOPHY
+
+### Heading: Engineering Intelligent Systems Through Practical Innovation
+
+I am an Artificial Intelligence and Data Science engineering student passionate about building intelligent applications and exploring emerging technologies.
+
+My development journey focuses on understanding how AI models work internally and applying that knowledge to create useful software solutions.
+
+I actively explore transformer architectures, Generative AI, LLM applications, RAG pipelines, Machine Learning, computer vision, and business intelligence.
+
+Through academic projects, internships, and independent development, I work across the complete development lifecycle — from understanding a problem and designing an architecture to implementing, testing, and improving an application.
+
+**Current Technical Focus:**
+
+- Generative AI and Large Language Models
+- Transformer Architecture and Attention Mechanisms
+- Retrieval-Augmented Generation (RAG)
+- FAISS and Vector Similarity Search
+- Machine Learning and Deep Learning
+- NLP and Text Processing
+- Computer Vision and Image Recognition
+- Data Analytics and Business Intelligence
+- Power BI and Tableau Dashboard Development
+- Full-Stack AI Application Development
+- Python Backend Development and API Integration
+
+**Core Philosophy — Learn by Building:**
+
+I believe understanding a technology requires implementing it, experimenting with it, and solving actual problems using it.
+
+**Development Principles:**
+
+- **Learning:** Understand the fundamentals before implementing advanced technologies.
+- **Engineering:** Focus on clean architecture, practical implementation, and maintainable code.
+- **Innovation:** Explore emerging AI technologies and convert concepts into working applications.
+- **Problem Solving:** Build applications around real-world requirements rather than technology alone.
+
+## 3. INTERNSHIPS & PROFESSIONAL DEVELOPMENT
+
+### Internship 01: Viyan Infotech
+
+**Position:** AI & Machine Learning Intern
+
+**Organization:** Viyan Infotech
+
+**Domain:** Artificial Intelligence, Machine Learning, and Generative AI
+
+**Role Overview:**
+
+Working as an AI & Machine Learning Intern, focusing on developing practical AI solutions, exploring modern machine learning technologies, and implementing intelligent applications.
+
+**Technical Focus Areas:**
+
+- Artificial Intelligence and Machine Learning
+- Python-based AI development
+- Natural Language Processing (NLP)
+- Generative AI and Large Language Models (LLMs)
+- Transformer architectures
+- Retrieval-Augmented Generation (RAG)
+- Data preprocessing and model development
+- AI application development and integration
+
+**Professional Development:**
+
+- Applying AI and Machine Learning concepts to practical development tasks.
+- Exploring modern AI frameworks and development tools.
+- Understanding end-to-end machine learning workflows.
+- Developing problem-solving and technical implementation skills.
+- Gaining practical exposure to AI-driven software development.
+
+
+## 4. SELECTED PROJECTS & TECHNICAL CASE STUDIES
+
+### Project 01: RAG-Based Document Question Answering System
+
+**Subtitle:** Interactive document understanding and question answering using Retrieval-Augmented Generation
+
+**Problem:**
+
+Users often need to read lengthy PDF documents to find specific information. Manually searching through documents can be time-consuming and inefficient.
+
+**Solution:**
+
+Developed a RAG-based application that allows users to upload their own documents and ask questions related to the uploaded content. The system retrieves relevant information from the document and generates contextual answers using a Large Language Model.
+
+**Role:** AI/ML and Backend Developer
+
+**Technology Stack:**
+
+Python, FastAPI, FAISS, Sentence Transformers, BM25, Cross-Encoder, Ollama, SQLite
+
+**Core Capabilities:**
+
+- User-uploaded document processing
+- PDF text extraction and preprocessing
+- Intelligent text chunking
+- Semantic vector embedding generation
+- FAISS-based similarity search
+- BM25 keyword-based retrieval
+- Hybrid document retrieval
+- Cross-Encoder reranking
+- User-driven question answering
+- Context-aware answer generation using an LLM
+- Responses grounded in uploaded document content
+
+**System Workflow:**
+
+1. Document Upload — The user uploads a document to the application.
+2. Text Extraction — The system extracts readable content from the uploaded document.
+3. Text Processing — Extracted content is divided into smaller chunks.
+4. Embedding Generation — Text chunks are converted into vector representations.
+5. Information Retrieval — FAISS and BM25 retrieve relevant document content.
+6. Reranking — Cross-Encoder improves the relevance of retrieved results.
+7. Question Answering — The user asks questions about the uploaded document.
+8. Answer Generation — Ollama generates contextual answers using the retrieved information.
+
+**Key Engineering Focus:**
+
+- Enabling interactive question answering over user-uploaded documents.
+- Retrieving relevant information from lengthy documents.
+- Combining semantic and keyword-based search.
+- Improving retrieval relevance through reranking.
+- Generating context-aware answers based on document content.
+
+### Project 02: AI Customer Intelligence System
+
+**Subtitle:** Customer review sentiment analysis using Natural Language Processing and Machine Learning
+
+**Problem:**
+
+Businesses receive customer reviews and feedback regularly. Understanding whether an individual customer review expresses positive, negative, or neutral sentiment can help identify customer opinions and satisfaction.
+
+**Solution:**
+
+Developed an AI-based Customer Intelligence System that takes customer reviews as input and analyzes the sentiment of each particular review using Natural Language Processing and Machine Learning techniques.
+
+**Role:** AI/ML Developer
+
+**Technology Stack:**
+
+Python, Pandas, NumPy, Scikit-learn, TF-IDF, Logistic Regression, BERT, NLP
+
+**Core Capabilities:**
+
+- Customer review input and processing
+- Text preprocessing
+- Natural Language Processing
+- Individual customer review analysis
+- Positive sentiment detection
+- Negative sentiment detection
+- Neutral sentiment detection
+- TF-IDF feature extraction
+- Logistic Regression-based sentiment classification
+- BERT-based Named Entity Recognition
+- Customer feedback analysis
+
+**System Workflow:**
+
+1. Review Input — The user provides a customer review.
+2. Text Preprocessing — The review is cleaned and prepared for analysis.
+3. Feature Extraction — TF-IDF converts the text into numerical features.
+4. Sentiment Classification — The trained Logistic Regression model predicts the review sentiment.
+5. Sentiment Output — The system identifies the review as Positive, Negative, or Neutral.
+6. Information Extraction — BERT-based Named Entity Recognition can identify relevant entities from the review.
+
+**Key Engineering Focus:**
+
+- Processing unstructured customer review text.
+- Applying NLP techniques to customer feedback.
+- Classifying individual reviews into sentiment categories.
+- Converting textual information into machine-readable features.
+- Extracting meaningful information from customer reviews.
+
+### Project 03: Trackora
+
+**Subtitle:** Karaoke track storage and management application for audio and video files
+
+**Problem:**
+
+Managing karaoke tracks in different formats can become difficult when audio and video files are stored separately without a dedicated system for organizing and accessing them.
+
+**Solution:**
+
+Developed Trackora, an application designed to store and manage karaoke tracks in both audio and video formats, providing a centralized way to organize and access karaoke media.
+
+**Technology Stack:**
+
+Flutter, Mobile and Desktop Application Development
+
+**Core Capabilities:**
+
+- Karaoke track storage
+- Audio file management
+- Video file management
+- Organizing karaoke media
+- Managing audio and video track collections
+- Mobile and desktop application experience
+
+**Key Engineering Focus:**
+
+- Building a dedicated karaoke media management application.
+- Supporting both audio and video karaoke tracks.
+- Organizing and managing stored media files.
+- Developing an accessible application experience across devices.
+
+## 5. TECHNICAL CAPABILITIES & SKILLS
+
+### Programming Languages
+
+Programming Languages
+
+Python — AI/ML development, backend programming, and data processing.
+C — Programming fundamentals, problem-solving, and structured programming.
+Java — Object-oriented programming and application development.
+JavaScript — Frontend and application development.
+SQL — Database querying, data retrieval, and database management.
+
+### Artificial Intelligence & Machine Learning
+
+- Machine Learning Fundamentals
+- Deep Learning Fundamentals
+- Natural Language Processing (NLP)
+- Generative AI
+- Large Language Models (LLMs)
+- Transformer Architecture
+- BERT
+- GPT-2
+- T5
+- Hugging Face Transformers
+- Scikit-learn
+- PyTorch
+- TensorFlow
+- Computer Vision
+- OpenCV
+- YOLO
+
+### LLM & RAG Engineering
+
+- Retrieval-Augmented Generation (RAG)
+- FAISS
+- Vector Embeddings
+- Semantic Search
+- Similarity Search
+- BM25 Retrieval
+- Cross-Encoder Reranking
+- Ollama
+- LLM Integration
+- Document Processing
+- Text Chunking
+- Prompt Engineering
+
+### Data Science, Business Intelligence & Analytics
+
+- Pandas
+- NumPy
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Microsoft Excel
+- Microsoft Power BI
+- Tableau
+- Data Visualization
+- Interactive Dashboard Development
+- Business Intelligence (BI)
+- Data Analysis and Reporting
+- Chart.js
+- Data Interpretation
+- KPI Monitoring and Visualization
+
+### Frontend Development
+
+- React.js
+- HTML5
+- CSS3
+- JavaScript
+- Flutter
+- Tailwind CSS
+- Responsive UI Development
+
+### Backend Development
+
+- Python
+- FastAPI
+- Django
+- REST API Development
+- Node.js Fundamentals
+
+### Database & Tools
+
+- PostgreSQL
+- SQLite
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- Figma
+
+### Development & Design
+
+- UI/UX Design
+- Figma Prototyping
+- Application Development
+- API Integration
+- Software Architecture
+- Database Integration
+
+
+## 6. CAREER OBJECTIVE & COLLABORATION
+
+**Professional Interests:**
+
+- AI Engineer
+- Machine Learning Engineer
+- Generative AI Developer
+- LLM Application Developer
+- RAG Engineer
+- Python Developer
+- AI Software Developer
+- Full-Stack AI Developer
+- Data Analyst
+- Business Intelligence Developer
+
+**Areas of Interest:**
+
+- Building practical AI applications.
+- Exploring advanced transformer architectures.
+- Developing intelligent document-processing systems.
+- Creating LLM-powered applications.
+- Developing scalable AI and software solutions.
+- Exploring emerging AI technologies.
+- Building interactive dashboards and analytical solutions.
+- Converting complex datasets into meaningful business insights.
+
+**Professional Objective:**
+
+To become a skilled AI Engineer capable of designing, developing, and deploying intelligent systems that solve meaningful real-world problems while continuously expanding my expertise in Machine Learning, Generative AI, Data Science, and software engineering.
+
+**Contact & Professional Links:**
+
+**Name:** Jaya Sonica S.  
+**Email:** veenajayasonica@gmail.com  
+**LinkedIn:** https://www.linkedin.com/in/jaya-sonica-s-766154334  
+**GitHub:** https://github.com/jayasonica  
+**Location:** Thiruvallur, Tamil Nadu, India
+
+========================================================================
