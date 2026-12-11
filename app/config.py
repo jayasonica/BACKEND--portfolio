@@ -162,6 +162,7 @@ def _resolve_cors_origins() -> List[str]:
         "http://127.0.0.1:5174",
         "http://127.0.0.1:3000",
         "http://127.0.0.1:8080",
+        "https://jayasonicaportfolio-beta.vercel.app",
     ]
 
     extra = os.getenv("CORS_ORIGINS", "")

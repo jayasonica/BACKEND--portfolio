@@ -9,7 +9,7 @@ services:
     environment:
       PORT: "8000"
       PORTFOLIO_KB_PATH: ${PORTFOLIO_KB_PATH:-/app/knowledge_base/input.txt}
-      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173,http://127.0.0.1:5173}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173,http://127.0.0.1:5173,https://jayasonicaportfolio-beta.vercel.app}
       RELOAD_API_KEY: ${RELOAD_API_KEY:-}
       CMS_API_URL: ${CMS_API_URL:-}
     volumes:
